@@ -39,9 +39,9 @@ To do this, create the `.env` file by clicking the "Add file" icon to the right 
 Then paste the text below in:
 
 ```
-"token"=""
-"prefix"=""
-"welcomeChannel"=""
+token=
+prefix=
+welcomeChannel=
 ```
 
 Then fill out the fields. There are instructions below for what to put for each field.
