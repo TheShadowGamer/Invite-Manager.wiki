@@ -23,10 +23,13 @@ Next, download invite manager to your project in the shell (the bottom right of 
 Move the bot files out of the bot folder and instead into the main app directory with `mv ./invite-manager/* ./`.
 
 ![Example](https://gyazo.com/51195efcff6421c0c6bd85096293fa29.gif)
-
-Finally, delete the unnecessary invite-manager folder by clicking the 3 dots to the right of the invite-manager folder under "Files" and selecting "Delete". When prompted, confirm deleting the folder by clicking "Yes, delete this folder".
+Next, delete the unnecessary invite-manager folder by clicking the 3 dots to the right of the invite-manager folder under "Files" and selecting "Delete". When prompted, confirm deleting the folder by clicking "Yes, delete this folder".
 
 ![Example](https://gyazo.com/505daedf1b546eeff87150b77237f7f3.gif)
+
+Finally, create a folder named `.data` and make a file named `db.sqlite` inside of it.
+
+![Example](https://gyazo.com/00f58160f1c801b531cd7814542001a8.gif)
 
 Congratulations! You have officially installed invite-manager onto your repl. Continue with the instructions below to set it up.
 
