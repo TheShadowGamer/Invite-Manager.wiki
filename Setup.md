@@ -1,4 +1,4 @@
-👋 Welcome! These instructions include setup + hosting for invite-manager on repl.it.
+👋 Welcome! These instructions include setup + hosting for invite manager on repl.it.
 
 ### 🌵 Create a repl.it account.
 
@@ -16,7 +16,7 @@ Right-click in the editor and click on "Command Palette". Then search and select
 
 ![Example](https://gyazo.com/f082b2a0e35b4de91e41a582ac308980.gif)
 
-Next, download invite manager to your project in the shell (the bottom right of the screen) with `git clone https://github.com/theshadowgamer/invite-manager.git`.
+Next, download invite manager to your project in the shell (the bottom right of the screen) with `git clone https://github.com/TheShadowGamer/invite-manager.git`.
 
 ![Example](https://gyazo.com/024f7366b9b3443aa0a0bbff290faf52.gif)
 
@@ -43,8 +43,6 @@ Then paste the text below in:
 
 ```
 token=
-prefix=
-welcomeChannel=
 ```
 
 Then fill out the fields. There are instructions below for what to put for each field.
@@ -78,10 +76,20 @@ The next step you have to do is copy the token. To do this, click Copy under Cli
 
 Please note that by sharing this with invite-manager, you are giving the bot code full access to the bot account you just created. Never share your token with anyone! It gives them full access to your bot account.
 
+Scroll down a bit and you will see "Privileged Gateway Intents". Make sure you have "SERVER MEMBERS INTENT" enabled.
+
 ![Example](https://gyazo.com/c47ffd684c711039c0ed310b4a53911b.png)
+
+## 🚀 Start editing the config.
+
+To do this, go to the config.js file. There are instructions below for each field.
 
 ### 🏷️ prefix
 What do you want to be the prefix for your commands? It can be anything.
+
+### Slash Commands
+
+Do you want the bot to have slash commands? This should be true or false.
 
 ### 📜 WelcomeChannel
 If you don't want a welcome channel, type "false". Otherwise, follow the following instructions to set a welcome channel.  
@@ -102,21 +110,7 @@ Next, exit out of settings right click on the channel you'd like the bot to send
 ![Example](https://gyazo.com/6c1482dce7dae19d9da893c3a21768e2.png)
 
 ## 🚪 Invite your bot.
-Inviting the bot is easy. Just head back to the application page on https://discordapp.com/developers and click OAuth2 on the side. 
-
-![Example](https://gyazo.com/d416129709a15c38e25dcaf5e1417a9c.png)
-
-Then, if you scroll down you will see Scopes and a ton of check boxes. Check the "bot" box so there is a check mark in the box.
-
-![Example](https://i.gyazo.com/57c37475f1c12bc55a7bab3489d87bda.png)
-
-Then scroll down to "Bot Permissions" and select the permissions you would like the bot to have. Note that if you don't give the bot the "Administrator" permission, you will need to make sure the bot has access to the channel that it has to respond to commands in and send welcome messages.
-
-![Example](https://gyazo.com/5b793fc60839a0944fd548c3eb2a416f.png)
-
-Next, you can look at the bottom of scopes and head to the link it shows to invite the bot. (Credit for these images: [yogurtsyum](https://github.com/yogurtsyum))
-
-![Example](https://i.gyazo.com/f6b1136836d4c87005f802e65dda5e3e.png)
+Inviting the bot is easy. Just click on the link that shows up in the logs. 
 
 Once you head to that link, you will be prompted to choose what Discord server you would like to add your bot to.
 
@@ -149,7 +143,13 @@ Congratulations! You just set up invite manager for yourself. Now, go test it ou
 Support Server: https://discord.gg/H7dShvv
 
 ## 🎮 Optional: Change your bot's activity.
-You can change your bot's activity by editing the `bot-status.json` file. First replace the `false` to `true` on the enabled line to enable the activity feature. Then you can put `online`, `idle`, `dnd`, `invisible` on the second line under the `status`. Then change the `activity_type` to `PLAYING`, `STREAMING`, `LISTENING`, or `WATCHING`. Set the `activity_text` option to the activity text (playing ...). Finally, (only if you set `activity_type` to `STREAMING`) set the `activity_url` option to the URL of the Twitch stream.
+You can change your bot's activity by editing the bot status section in the config.js file. First replace the `false` to `true` on the enabled line to enable the activity feature. Then you can put `online`, `idle`, `dnd`, `invisible` on the second line under the `status`. Then change the `activity_type` to `PLAYING`, `STREAMING`, `LISTENING`, or `WATCHING`. Set the `activity_text` option to the activity text (playing ...). Finally, (only if you set `activity_type` to `STREAMING`) set the `activity_url` option to the URL of the Twitch stream.
+
+## ✔ Optional: Invite Rewards
+You can add invite rewards to the bot. To do this, go to the config.js file and set `inviteRewards` to `true`. Then simply change the required invites for each invite reward and the roleID to the role that they should get when they hit the required invites ID.
+
+## Optional: Custom Welcome and Leave Messages
+You can change the welcome and leave messages by going to the config.js file. Read the note to the side of each to know what you can use inside of the welcome and leave messages.
 
 ## 🔨 Discord API TOS
 Please note that Discord has a TOS for its API: https://discord.com/developers/docs/legal
